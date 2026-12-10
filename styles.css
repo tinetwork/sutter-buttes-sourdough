@@ -152,3 +152,8 @@ table.places{width:100%;border-collapse:collapse;background:#fff;border:1px soli
 /* Her logo in the header */
 .brand-logo{height:64px;width:auto;display:block;mix-blend-mode:multiply}
 @media (max-width:680px){.brand-logo{height:50px}}
+
+/* Keep the site in its own (light) colors even when the phone is in dark mode */
+:root{color-scheme:light}
+.brand-logo{height:76px}
+@media (max-width:680px){.brand-logo{height:58px}}
