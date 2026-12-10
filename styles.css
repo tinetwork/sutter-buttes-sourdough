@@ -322,3 +322,8 @@ section[id],footer[id]{scroll-margin-top:150px}
   .main-nav{top:106px}
   .hero-seal{height:auto;width:min(400px,88vw)}
 }
+
+/* Watermarks, wider + a touch stronger (Martin, Dec 10: "go a little more") */
+.watermark::before{background-size:480px auto;opacity:.06}
+.watermark-l::before{background-position:left -90px center}
+@media (max-width:680px){.watermark-l::before{background-position:left -120px top 24px}}
