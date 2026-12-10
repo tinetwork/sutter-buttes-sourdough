@@ -68,6 +68,7 @@ a{color:var(--accent-dark)}
 .menu-card b{white-space:nowrap;color:var(--brown)}
 .gallery{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;margin-top:1.5rem}
 .gallery img{width:100%;height:320px;object-fit:cover;border-radius:16px;box-shadow:0 10px 26px rgba(90,58,30,.14)}
+.gallery img.logo-img{object-fit:contain;background:var(--cream);padding:12px}
 
 /* Where */
 .day-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin:2.2rem auto}
