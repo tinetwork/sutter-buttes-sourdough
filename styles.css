@@ -70,6 +70,13 @@ a{color:var(--accent-dark)}
 .gallery img{width:100%;height:320px;object-fit:cover;border-radius:16px;box-shadow:0 10px 26px rgba(90,58,30,.14)}
 .gallery img.logo-img{object-fit:contain;background:var(--cream);padding:12px}
 
+/* Shop supplies */
+.shop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.shop-grid a{display:flex;align-items:center;justify-content:center;text-align:center;background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:1rem 1.2rem;font-weight:800;color:var(--brown);text-decoration:none;transition:all .15s ease}
+.shop-grid a:hover{background:var(--accent);border-color:var(--accent);color:#fff;transform:translateY(-2px)}
+.quote{margin-top:2.2rem;font-family:"Fraunces",serif;font-style:italic;font-size:1.25rem;color:var(--brown)}
+.quote span{font-size:1rem;color:var(--muted)}
+
 /* Where */
 .day-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin:2.2rem auto}
 .day-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.15rem 1.3rem}
@@ -118,6 +125,9 @@ table.places{width:100%;border-collapse:collapse;background:#fff;border:1px soli
   .loaf-grid{grid-template-columns:1fr 1fr}
   .section,.hero{padding-left:1.25rem;padding-right:1.25rem}
   .header-inner{padding-left:1.25rem;padding-right:1.25rem}
+}
+@media (max-width:960px){
+  .shop-grid{grid-template-columns:1fr 1fr}
 }
 @media (max-width:680px){
   .menu-grid,.gallery{grid-template-columns:1fr}
