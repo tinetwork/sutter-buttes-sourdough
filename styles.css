@@ -168,3 +168,11 @@ section[id]{scroll-margin-top:96px}
 .footer-nav{display:flex;gap:1.4rem;justify-content:center;flex-wrap:wrap;margin:.5rem 0 .9rem}
 .footer-nav a{text-decoration:none;font-weight:700}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+/* Verification fixes: opaque header, narrower mobile menu, readable table */
+.site-header{background:var(--paper)}
+@media (max-width:680px){
+  .main-nav{width:min(78vw,300px)}
+  .places td a{white-space:nowrap}
+}
+table.places{min-width:620px}
